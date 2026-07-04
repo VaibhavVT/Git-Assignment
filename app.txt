@@ -4,3 +4,4 @@ Feature added
 Remember me
 Bug Fixed
 Hello from main
+Hello from feature
